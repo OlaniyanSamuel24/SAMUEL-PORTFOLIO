@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Samuel | Frontend Developer</title>
+  <meta name="description" content="Samuel - Frontend Developer Portfolio" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+  <div class="container nav">
+    <h1 class="logo"><a href="#home">Samuel</a></h1>
+
+    <nav class="nav-main" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+    >
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container hero-content">
+
+    <div class="hero-text">
+      <p class="hero-kicker">Frontend Developer & Computer Science Student</p>
+      <h1 class="hero-title">Designing clean, modern web experiences.</h1>
+      <p class="hero-subtitle">
+        I build responsive interfaces, craft smooth interactions, and turn ideas into polished products.
+      </p>
+      <p class="typing"></p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="./Asset/MY RESUME.pdf" class="btn btn-outline" download>Download CV</a>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <div class="hero-img-frame">
+        <img
+          src="WhatsApp Image 2026-02-02 at 3.04.53 AM.jpeg"
+          alt="Portrait of Samuel, Frontend Developer"
+        />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I am a passionate Frontend Developer and Computer Science student
+      dedicated to building responsive, modern, and user-friendly web
+      applications. I enjoy transforming ideas into clean interfaces
+      and continuously improving my technical skills.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills">
+
+      <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><span data-width="95%"></span></div>
+      </div>
+
+      <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><span data-width="90%"></span></div>
+      </div>
+
+      <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar"><span data-width="85%"></span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section reveal">
+  <div class="container">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Frontend Developer Intern</h3>
+        <span>2025 - Present</span>
+        <p>Built responsive interfaces and improved UI performance.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>SIWES Training</h3>
+        <span>2024</span>
+        <p>Gained hands-on experience in HTML, CSS, and JavaScript.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects">
+
+      <div class="project-card">
+        <img src="landing (2).jpeg" alt="Landing page" loading="lazy" />
+        <h3>Landing Page</h3>
+        <p>Responsive landing page built with HTML &amp; CSS.</p>
+        <div class="project-links">
+          <a href="#">Live</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="portfo.jpeg" alt="Portfolio website" loading="lazy" />
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio with subtle animations and full responsiveness.</p>
+        <div class="project-links">
+          <a href="#">Live</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="calcu.jpeg" alt="Calculator app" loading="lazy" />
+        <h3>Calculator App</h3>
+        <p>Modern calculator app with smooth animations and responsiveness.</p>
+        <div class="project-links">
+          <a href="#">Live</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+
+    <form class="contact-form">
+      <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        aria-label="Your name"
+        required
+      />
+      <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        aria-label="Your email"
+        required
+      />
+      <textarea
+        name="message"
+        placeholder="Your Message"
+        aria-label="Your message"
+        required
+      ></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="socials">
+    <a href="#" aria-label="GitHub">
+      <i class="fab fa-github" aria-hidden="true"></i>
+    </a>
+    <a href="#" aria-label="LinkedIn">
+      <i class="fab fa-linkedin" aria-hidden="true"></i>
+    </a>
+    <a href="#" aria-label="Twitter">
+      <i class="fab fa-twitter" aria-hidden="true"></i>
+    </a>
+  </div>
+  <p>© 2026 Samuel. All rights reserved.</p>
+</footer>
+
+<button id="topBtn" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<script src="script.js" defer></script>
+</body>
+</html>
